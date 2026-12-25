@@ -148,7 +148,7 @@ Resources:
     UpdateReplacePolicy: Retain
     Properties:
       ImageId: !If [UsePinnedImage, !Ref PinnedImageId, !Ref Ami]
-      InstanceType: t4g.small
+      InstanceType: t4g.micro
       IamInstanceProfile: !Ref Profile
       DisableApiTermination: true
       NetworkInterfaces:
